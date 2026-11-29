@@ -21,15 +21,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-db
-- repo: wakemeops
-  subrepo: dev
-  binname: influx-cli
-  visiblename: influx-cli
-  version: 2.5.0
-  origversion: 2.5.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: gentoo
   srcname: dev-db/influx-cli
   visiblename: dev-db/influx-cli
@@ -304,6 +295,15 @@
   visiblename: influx-cli
   version: 2.6.0
   origversion: 2.6.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: influx-cli
+  visiblename: influx-cli
+  version: 2.5.0
+  origversion: 2.5.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
